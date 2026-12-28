@@ -238,7 +238,7 @@ body::before {
   clip-path: polygon(0 3px, 50% calc(52% + 2px), 100% 3px, 100% 100%, 0 100%);
 }
 .indice{
-   text-transform: lowercase;
+   font-size: 9px;
 }
 /* Rabat (triangle supérieur) */
 .env-flap {
