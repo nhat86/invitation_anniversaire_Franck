@@ -60,7 +60,7 @@ const WHATSAPP_NUMBER = "33652168826";
  * Note : protection légère — sur un site statique, le code reste lisible
  * dans le code source de la page.
  */
-const INVITATION_CODE = "wrede5018";
+const INVITATION_CODE = "wrede1977";
 
 /* Premières lignes du message WhatsApp (mode 2 uniquement ; le détail des
    participants est ajouté automatiquement d'après le formulaire). */
